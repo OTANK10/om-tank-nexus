@@ -11,7 +11,7 @@ const recommendationsData = [
     type: "Book",
     category: "Science Fiction",
     description: "A profound short story spanning trillions of years, exploring humanity's quest to reverse entropy. Asimov's masterpiece that makes you ponder the ultimate fate of the universe.",
-    image: "/lovable-uploads/the-last-question.png",
+    image: "/lovable-uploads/the-last-question.webp",
     link: "https://users.ece.cmu.edu/~gamvrosi/thelastq.html"
   },
   {
@@ -21,7 +21,7 @@ const recommendationsData = [
     type: "TV Show",
     category: "Drama",
     description: "The acting is absolutely out of this world and the story mirroring real-life media conglomerate families and the corporate world is just brilliant. A masterclass in character development and power dynamics.",
-    image: "/lovable-uploads/b11fdddf-5e68-4094-b943-62e951cbe621.png",
+    image: "/lovable-uploads/b11fdddf-5e68-4094-b943-62e951cbe621.webp",
     link: "https://share.google/wJkqxCQ2pXrdIehrX"
   },
   {
@@ -31,7 +31,7 @@ const recommendationsData = [
     type: "Book",
     category: "Philosophy",
     description: "My first time interacting with Russian philosophy and clearly this is a hard-hitting one. A profound exploration of faith, doubt, and morality that challenges every assumption about human nature.",
-    image: "/lovable-uploads/63234440-7b11-4bfb-a98e-979564ef1ddb.png",
+    image: "/lovable-uploads/63234440-7b11-4bfb-a98e-979564ef1ddb.webp",
     link: "https://share.google/zwGs8kuP4k9nmKJ8r"
   },
   {
@@ -41,7 +41,7 @@ const recommendationsData = [
     type: "Video Game",
     category: "Gaming",
     description: "I had not touched a video game since half a decade, and the hype around this made me try it. Absolutely mind blown how good a new gaming company made this game. From the soundtrack, to the story, to the character, to the art and the best of all the depiction of French art and culture. Absolute cinema.",
-    image: "/lovable-uploads/69f1d39d-4b45-4744-b8d9-8ce54034981d.png",
+    image: "/lovable-uploads/69f1d39d-4b45-4744-b8d9-8ce54034981d.webp",
     link: "https://share.google/SAV9iPDnhOjLZ224N"
   },
   {
@@ -51,7 +51,7 @@ const recommendationsData = [
     type: "TV Show",
     category: "Science Fiction",
     description: "Mind-bending hard science fiction that combines physics, computer science, and philosophy. The technical concepts are brilliantly woven into the narrative.",
-    image: "/lovable-uploads/328a10fe-ce5e-4c58-be48-e00da6fd7a6c.png",
+    image: "/lovable-uploads/328a10fe-ce5e-4c58-be48-e00da6fd7a6c.webp",
     link: "https://share.google/qWTltnAcfrrk3TgWl"
   }
 ];

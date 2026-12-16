@@ -15,18 +15,6 @@ const publicationsData = [
     description: "This study introduces Squishy Circuits (SCs) as a promising low-cost biointerface electrode material for electrophysiological applications. SCs exhibit self-healing properties and show normalized impedance of 3.4 ± 0.6 kΩ at 1 kHz, which is 4 times lower than copper and 10 times lower than Ag/AgCl gel electrodes, with signal-to-noise ratios up to 115.",
     keywords: ["Bioelectronics", "Wearable Technology", "Electrophysiology", "Low-cost Sensors", "Self-healing Materials"],
     link: "https://www.cell.com/device/fulltext/S2666-9986(24)00475-7"
-  },
-  {
-    id: 2,
-    title: "Smart Shoes - First Steps in Bio-Mechanical Sensing",
-    authors: "Om Tank, Malachi Mcknight, Owen Fedele, Mandy Peng, Jeremy Gummeson, Baird Soules, Margo Neely",
-    venue: "IEEE Pervasive Computing Journal",
-    year: "2026",
-    type: "Journal Paper",
-    status: "Under Review",
-    description: "An open-access paper on the technology of the Neely 33 Smart Shoe, exploring innovative approaches to bio-mechanical sensing through intelligent wearable technology with integrated pressure sensors and real-time data processing capabilities.",
-    keywords: ["Wearable Technology", "Bio-mechanical Sensing", "Smart Shoes", "Pervasive Computing", "Sensor Fusion"],
-    link: "#"
   }
 ];
 
@@ -40,7 +28,7 @@ const Publications = () => {
             Research <span className="gradient-text">Publications</span>
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Contributions to the field of biomedical-electronics and wearable tech sensing systems.
+            Published work and where my research is heading.
           </p>
         </div>
 
@@ -131,12 +119,12 @@ const Publications = () => {
               <h3 className="text-lg font-semibold">Future Research Interests</h3>
             </div>
             <p className="text-muted-foreground mb-4">
-              My future research aims to explore new frontiers in VLSI and IC development by leveraging artificial intelligence 
-              to revolutionize chip design methodologies, optimize circuit performance, and accelerate the development of 
-              next-generation computing architectures for emerging applications.
+              Starting Spring 2027 I am joining a research lab at CMU to work on optimizing compilers for modern architectures:
+              mapping and scheduling programs onto spatial and domain-specific hardware such as CGRAs and custom ASICs,
+              informed by what I know about CPU microarchitecture and writing fast code.
             </p>
             <div className="flex flex-wrap justify-center gap-2">
-              {["VLSI Design", "AI Hardware", "Low Power Computing", "Memory Systems", "Edge Computing"].map((area, idx) => (
+              {["Optimizing Compilers", "CGRAs", "Domain-Specific Accelerators", "Hardware-Software Co-Design", "Computer Architecture"].map((area, idx) => (
                 <Badge key={idx} variant="secondary" className="text-sm">
                   {area}
                 </Badge>

@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import cmuLogo from "@/assets/cmu-logo-new.png";
 
-const UMASS_LOGO = "/lovable-uploads/840b11ca-d415-47c5-af0d-a26909dae55b.png";
+const UMASS_LOGO = "/lovable-uploads/840b11ca-d415-47c5-af0d-a26909dae55b.webp";
 
 type Role = {
   title: string;

@@ -20,7 +20,7 @@ const inquiryTypes = [
   {
     icon: <Briefcase className="w-5 h-5" />,
     title: "Professional Opportunities",
-    description: "Internships, full-time positions, consulting projects"
+    description: "Full-time roles starting January 2028"
   },
   {
     icon: <MessageCircle className="w-5 h-5" />,
@@ -39,7 +39,7 @@ const Contact = () => {
             Let's <span className="gradient-text">Connect</span>
           </h1>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Whether you're an industry recruiter or fellow researcher, I'd love to discuss opportunities and collaborations.
+            I'm looking for full-time roles starting January 2028 in compilers for custom hardware, hardware-software co-design, and performance engineering.
           </p>
         </div>
 
@@ -92,30 +92,33 @@ const Contact = () => {
 
         {/* What I'm Open To */}
         <Card className="p-8 shadow-medium mb-16 animate-fade-in">
-          <h3 className="text-2xl font-bold mb-6 text-center">What I'm Open To</h3>
+          <h3 className="text-2xl font-bold mb-2 text-center">What I'm Open To</h3>
+          <p className="text-center text-muted-foreground mb-8">
+            Full-time roles starting January 2028
+          </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="text-center">
               <div className="text-accent mb-3 flex justify-center">
                 <Briefcase className="w-8 h-8" />
               </div>
-              <h4 className="font-semibold mb-2">Research Opportunities</h4>
-              <p className="text-sm text-muted-foreground">VLSI design, AI-hardware optimization, academic research projects</p>
+              <h4 className="font-semibold mb-2">Compilers for Custom Hardware</h4>
+              <p className="text-sm text-muted-foreground">Optimizing compilers and code generation for ASICs, accelerators, and CGRAs</p>
             </div>
 
             <div className="text-center">
               <div className="text-accent mb-3 flex justify-center">
                 <Briefcase className="w-8 h-8" />
               </div>
-              <h4 className="font-semibold mb-2">Internship Opportunities</h4>
-              <p className="text-sm text-muted-foreground">Summer internships, co-op programs, industry experience</p>
+              <h4 className="font-semibold mb-2">Hardware-Software Co-Design</h4>
+              <p className="text-sm text-muted-foreground">Work that spans CPU microarchitecture, the compiler, and the code that runs on it</p>
             </div>
-            
+
             <div className="text-center">
               <div className="text-accent mb-3 flex justify-center">
-                <MessageCircle className="w-8 h-8" />
+                <Briefcase className="w-8 h-8" />
               </div>
-              <h4 className="font-semibold mb-2">Collaboration</h4>
-              <p className="text-sm text-muted-foreground">Research partnerships, open source projects, community initiatives</p>
+              <h4 className="font-semibold mb-2">Performance Engineering</h4>
+              <p className="text-sm text-muted-foreground">Low-latency, high-throughput systems where knowing the machine matters</p>
             </div>
           </div>
         </Card>

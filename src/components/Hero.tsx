@@ -43,9 +43,9 @@ const Hero = () => {
       <div className="max-w-3xl mx-auto px-6 relative z-10">
         <div className="flex flex-col items-center text-center">
           <img
-            src="/lovable-uploads/4e0ac380-d36e-4687-a1d0-67d21723ebef.png"
+            src="/lovable-uploads/4e0ac380-d36e-4687-a1d0-67d21723ebef.webp"
             alt="Om Tank"
-            className="w-28 h-28 md:w-36 md:h-36 rounded-full object-cover border border-border shadow-soft mb-8"
+            className="w-28 h-28 md:w-36 md:h-36 rounded-full object-cover ring-4 ring-primary ring-offset-4 ring-offset-background shadow-soft mb-8"
           />
 
           <h1 className="text-4xl md:text-6xl font-semibold tracking-tight text-foreground mb-3">
@@ -60,9 +60,8 @@ const Hero = () => {
             microarchitecture and performance-critical software.
           </p>
           <p className="text-base md:text-lg leading-relaxed text-muted-foreground mb-10">
-            I have verified L3-cache and prefetch behavior in an AMD Zen-based processor, built out-of-order core structures,
-            and tuned SIMD kernels to 77% of machine peak. My research direction is compilers:
-            generating fast code for spatial and domain-specific hardware such as CGRAs and custom ASICs.
+            My research direction is compilers: generating fast code for spatial and domain-specific
+            hardware such as CGRAs and custom ASICs.
           </p>
         </div>
 

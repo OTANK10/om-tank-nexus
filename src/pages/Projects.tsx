@@ -277,7 +277,7 @@ const projectsData = [
     ],
     technologies: ["C++", "Nordic nRF52840", "BLE", "PCB Design", "Sensor Fusion"],
     status: "In Development",
-    image: "/lovable-uploads/e50bbb0f-e070-4e3e-a30b-afff4b12738d.png",
+    image: "/lovable-uploads/e50bbb0f-e070-4e3e-a30b-afff4b12738d.webp",
     websiteUrl: "https://neelyanddaughters.com/portfolio-posts/neely-air-freestyle/"
   },
   {

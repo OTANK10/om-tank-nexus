@@ -17,7 +17,7 @@ const communityData = [
       eventsPlanned: "15+",
       culturalShowcases: "8"
     },
-    image: "/lovable-uploads/8c5e2802-f890-4c9d-88e5-8da94939359d.png",
+    image: "/lovable-uploads/8c5e2802-f890-4c9d-88e5-8da94939359d.webp",
     skills: ["Event Management", "Community Building", "Cultural Programming"],
     link: "https://umassamherst.campuslabs.com/engage/organization/indianstudentsunion"
   },
@@ -34,7 +34,7 @@ const communityData = [
       covidAwareness: "500+",
       educationPrograms: "12"
     },
-    image: "/lovable-uploads/dcb03e8a-5c95-4ad7-b36a-c180ae2dfec8.png",
+    image: "/lovable-uploads/dcb03e8a-5c95-4ad7-b36a-c180ae2dfec8.webp",
     skills: ["STEM Education", "Community Outreach", "Health Awareness"]
   },
   {
@@ -50,7 +50,7 @@ const communityData = [
       weeklyMeetings: "100+",
       culturalDishes: "25+"
     },
-    image: "/lovable-uploads/e02fb684-5dce-4947-8969-0734f385bc19.png",
+    image: "/lovable-uploads/e02fb684-5dce-4947-8969-0734f385bc19.webp",
     skills: ["Cultural Exchange", "Event Coordination", "Recipe Development"],
     link: "https://umassamherst.campuslabs.com/engage/organization/umasscookingclub"
   },
@@ -67,7 +67,7 @@ const communityData = [
       accuracyRate: "85%+",
       collaborations: "3"
     },
-    image: "/lovable-uploads/83ce3140-6aa8-4032-a140-0d664c2a4aee.png",
+    image: "/lovable-uploads/83ce3140-6aa8-4032-a140-0d664c2a4aee.webp",
     skills: ["Scientific Research", "AI/Machine Learning", "Biomedical Innovation", "Sustainability"],
     link: "https://icons.cns.umass.edu/homepage"
   }

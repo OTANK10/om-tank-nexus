@@ -15,11 +15,11 @@ const hobbiesData = [
       "Specialized in fusion and traditional cuisines"
     ],
     images: [
-      "/lovable-uploads/df1ed70f-097b-412e-87e2-53216f018661.png",
-      "/lovable-uploads/d93f98d1-1ea7-47ae-b1e6-e068b0baf912.png",
-      "/lovable-uploads/770264c3-95a3-4eb7-a934-cd3b59a8b123.png"
+      "/lovable-uploads/df1ed70f-097b-412e-87e2-53216f018661.webp",
+      "/lovable-uploads/d93f98d1-1ea7-47ae-b1e6-e068b0baf912.webp",
+      "/lovable-uploads/770264c3-95a3-4eb7-a934-cd3b59a8b123.webp"
     ],
-    mainImage: "/lovable-uploads/df1ed70f-097b-412e-87e2-53216f018661.png"
+    mainImage: "/lovable-uploads/df1ed70f-097b-412e-87e2-53216f018661.webp"
   },
   {
     id: 2,
@@ -33,10 +33,10 @@ const hobbiesData = [
       "Regular hiker of Norwottuck mountain range in Massachusetts"
     ],
     images: [
-      "/lovable-uploads/7e251dc3-a3d0-43f1-930e-c11aad9e175c.png",
-      "/lovable-uploads/08294ee7-0adb-4761-b261-ab51332bb89f.png"
+      "/lovable-uploads/7e251dc3-a3d0-43f1-930e-c11aad9e175c.webp",
+      "/lovable-uploads/08294ee7-0adb-4761-b261-ab51332bb89f.webp"
     ],
-    mainImage: "/lovable-uploads/7e251dc3-a3d0-43f1-930e-c11aad9e175c.png"
+    mainImage: "/lovable-uploads/7e251dc3-a3d0-43f1-930e-c11aad9e175c.webp"
   },
   {
     id: 3,
@@ -50,10 +50,10 @@ const hobbiesData = [
       "Active maker at UMass makerspace"
     ],
     images: [
-      "/lovable-uploads/af7e711c-45c8-462a-9a64-8b43d4e9a689.png",
-      "/lovable-uploads/a3c67be6-9a37-44fe-b96a-b9f85026c725.png"
+      "/lovable-uploads/af7e711c-45c8-462a-9a64-8b43d4e9a689.webp",
+      "/lovable-uploads/a3c67be6-9a37-44fe-b96a-b9f85026c725.webp"
     ],
-    mainImage: "/lovable-uploads/af7e711c-45c8-462a-9a64-8b43d4e9a689.png"
+    mainImage: "/lovable-uploads/af7e711c-45c8-462a-9a64-8b43d4e9a689.webp"
   },
   {
     id: 4,
@@ -65,7 +65,7 @@ const hobbiesData = [
       "Considered for SEA competitive team",
       "High-level tactical gameplay and strategy"
     ],
-    mainImage: "/lovable-uploads/5c7816de-b9a4-40b9-88c2-090fadd702cd.png"
+    mainImage: "/lovable-uploads/5c7816de-b9a4-40b9-88c2-090fadd702cd.webp"
   },
   {
     id: 5,
@@ -77,7 +77,7 @@ const hobbiesData = [
       "Competed in state level collegiate competition",
       "Consistent strength training and progression"
     ],
-    mainImage: "/lovable-uploads/cf387880-edea-464c-bd46-e4b6ee2dd407.png"
+    mainImage: "/lovable-uploads/cf387880-edea-464c-bd46-e4b6ee2dd407.webp"
   }
 ];
 
