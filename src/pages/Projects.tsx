@@ -5,6 +5,22 @@ import { Code, Microchip, Brain, Smartphone, Zap, Cpu, ExternalLink, Github, Glo
 
 const projectsData = [
   {
+    id: 17,
+    title: "Custom Branch Predictor: 2nd Place, Class Competition",
+    course: "CMU 18-740 · Computer Architecture, Lab 1",
+    academic: true,
+    category: "Hardware",
+    description: "Designed and tuned a custom branch predictor for the 18-740 class-wide branch prediction competition, aiming for the lowest misprediction rate on the course's benchmark traces under a fixed hardware storage budget.",
+    highlights: [
+      "Placed 2nd in the class-wide branch predictor competition",
+      "Invited to present our design to Apple CPU architects",
+      "Tuned predictor structure and history usage within a fixed storage budget"
+    ],
+    technologies: ["C++", "Branch Prediction", "Microarchitecture", "Trace-Driven Simulation"],
+    status: "Fall 26",
+    image: "/api/placeholder/400/300"
+  },
+  {
     id: 14,
     title: "Fast YOLOv8n Inference on a 20-Core Intel Xeon",
     course: "CMU 18-645 · How to Write Fast Code",
@@ -27,7 +43,7 @@ const projectsData = [
     course: "CMU 18-643 · Reconfigurable Logic",
     academic: true,
     category: "Hardware",
-    description: "Design-space exploration of a tiled HLS convolution accelerator for YOLOv8n's 32 3×3 layers on a Zynq UltraScale+ FPGA, in a team of four. We swept MAC-array shape, on-chip tile size and AXI bus width, built each design point to a bitstream, ran it on the board, and mapped the latency vs. resource Pareto frontier.",
+    description: "Design-space exploration of a tiled HLS convolution accelerator for YOLOv8n's 32 3×3 layers on a Zynq UltraScale+ FPGA, in a team of four. I built the HLS kernel, designed the project's overall structure and build/test flow, and produced the final Pareto analysis. We swept MAC-array shape, on-chip tile size and AXI bus width, built each design point to a bitstream, and ran it on the board.",
     highlights: [
       "17 design points built and verified on hardware against real YOLOv8n data",
       "Best design (8×8 array, 64 FP32 MACs): 469.5 ms for all 32 layers, 155× the on-board ARM core",
@@ -52,6 +68,22 @@ const projectsData = [
       "Quantified when the NPU's one-time setup cost pays off against the GPU"
     ],
     technologies: ["Python", "C", "Hexagon SDK", "QNN", "Android NDK", "Performance Counters"],
+    status: "Fall 26",
+    image: "/api/placeholder/400/300"
+  },
+  {
+    id: 18,
+    title: "Out-of-Order Superscalar CPU and Cache Coherence in gem5",
+    course: "CMU 18-740 · Computer Architecture, Lab 2",
+    academic: true,
+    category: "Hardware",
+    description: "Built the core structures of an out-of-order superscalar processor in the gem5 simulator, including the reorder buffer, instruction queue and load/store queue for a 4-wide machine, and implemented cache coherence protocols for the memory system.",
+    highlights: [
+      "Reorder buffer, instruction queue and load/store queue for a 4-wide out-of-order core",
+      "Implemented cache coherence protocols for a multicore memory system",
+      "Built, tested and evaluated end to end in the gem5 simulator"
+    ],
+    technologies: ["C++", "gem5", "Out-of-Order Execution", "Cache Coherence", "Microarchitecture"],
     status: "Fall 26",
     image: "/api/placeholder/400/300"
   },
