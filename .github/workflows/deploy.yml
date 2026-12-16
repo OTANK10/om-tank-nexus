@@ -20,7 +20,12 @@ jobs:
       - run: npm run build
 
       - name: Copy index.html to 404.html
-        run: cp dist/index.html dist/404.html
+        run: |
+          cp dist/index.html dist/404.html
+          # Serve each app route with HTTP 200 so crawlers and link previews work
+          for r in projects publications community hobbies recommends contact; do
+            mkdir -p dist/$r && cp dist/index.html dist/$r/index.html
+          done
 
       - name: Debug build output
         run: |
