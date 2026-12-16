@@ -37,6 +37,19 @@ const experience: Role[] = [
     tags: [],
   },
   {
+    title: "Industry Capstone, Ambient Reactive Extrusion",
+    org: "PPG",
+    location: "Pittsburgh, PA",
+    period: "Aug 2026 – Dec 2026",
+    logo: "/logos/ppg.svg",
+    logoClass: "w-9",
+    points: [
+      "Semester-long engagement with PPG's Ambient Reactive Extrusion (ARE) team to find markets for the technology beyond aerospace, through market research, opportunity assessments, and presentations to the team.",
+      "Owned the robotics vertical: interviewed robotics companies in China and a YC-backed US robotics startup to test where ARE fits.",
+    ],
+    tags: ["Market discovery", "Additive manufacturing", "Robotics"],
+  },
+  {
     title: "ML Systems Intern",
     org: "The Reclamation Factory",
     location: "Pittsburgh, PA",
