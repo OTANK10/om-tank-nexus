@@ -1,9 +1,60 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/enhanced-button";
-import { Code, Microchip, Brain, Smartphone, Zap, Cpu, ExternalLink, Github, Globe, ArrowRight } from "lucide-react";
+import { Code, Microchip, Brain, Smartphone, Zap, Cpu, ExternalLink, Github, Globe, ArrowRight, GraduationCap, Lock } from "lucide-react";
 
 const projectsData = [
+  {
+    id: 14,
+    title: "Fast YOLOv8n Inference on a 20-Core Intel Xeon",
+    course: "CMU 18-645 · How to Write Fast Code",
+    academic: true,
+    category: "HPC",
+    description: "Rebuilt every FP32 convolution of YOLOv8n object detection as hand-optimized C++ kernels for a dual-socket Broadwell Xeon, in a team of three. I owned the 3×3 stride-1 convolution (66% of the model's FLOPs) and designed the AVX2/FMA register-tiled microkernel that ended up running all 63 convolutions, with bias and SiLU fused in registers.",
+    highlights: [
+      "85% of peak FLOPs on the 3×3 layers (95% for the microkernel alone)",
+      "1.23× faster than OpenCV DNN on 1 core, 1.6–1.8× faster on 20 cores",
+      "Reduction-free OpenMP scheme, bit-identical output at any core count",
+      "End-to-end output matches OpenCV (max relative error 3×10⁻⁵)"
+    ],
+    technologies: ["C++", "AVX2 / FMA", "Inline Assembly", "OpenMP", "ONNX", "Performance Engineering"],
+    status: "Fall 26",
+    image: "/api/placeholder/400/300"
+  },
+  {
+    id: 15,
+    title: "FPGA Accelerator for YOLOv8n Convolutions on the Ultra96-V2",
+    course: "CMU 18-643 · Reconfigurable Logic",
+    academic: true,
+    category: "Hardware",
+    description: "Design-space exploration of a tiled HLS convolution accelerator for YOLOv8n's 32 3×3 layers on a Zynq UltraScale+ FPGA, in a team of four. We swept MAC-array shape, on-chip tile size and AXI bus width, built each design point to a bitstream, ran it on the board, and mapped the latency vs. resource Pareto frontier.",
+    highlights: [
+      "17 design points built and verified on hardware against real YOLOv8n data",
+      "Best design (8×8 array, 64 FP32 MACs): 469.5 ms for all 32 layers, 155× the on-board ARM core",
+      "Found that LUTs, not DSPs, cap the array; moving FP32 adds into fabric let it grow to 8×8",
+      "Three-term latency model fit to two runs predicts most other points within 5%"
+    ],
+    technologies: ["Vitis HLS", "C++", "Zynq UltraScale+", "AXI", "Python", "Design Space Exploration"],
+    status: "Fall 26",
+    image: "/api/placeholder/400/300"
+  },
+  {
+    id: 16,
+    title: "Profiling a Heterogeneous Snapdragon SoC: CPU, GPU, DSP and NPU",
+    course: "CMU 18-740 · Computer Architecture, Lab 3",
+    academic: true,
+    category: "Hardware",
+    description: "Characterized every compute engine of a Qualcomm Snapdragon 8 Elite Gen 5 dev kit (Oryon CPU clusters, Adreno GPU, Hexagon DSP with HVX, and Hexagon NPU) with performance counters, microbenchmarks, rooflines and modeled power. The common thread: where the data lives and how it moves decides performance on every engine.",
+    highlights: [
+      "Mapped caches, DRAM latency and the CPU roofline (106.6 GFLOP/s, 81.9 GB/s)",
+      "DMA into the DSP's VTCM scratchpad ran 2.5× faster than the DDR path",
+      "Uncoalesced GPU access cost 18× more energy per useful byte",
+      "Quantified when the NPU's one-time setup cost pays off against the GPU"
+    ],
+    technologies: ["Python", "C", "Hexagon SDK", "QNN", "Android NDK", "Performance Counters"],
+    status: "Fall 26",
+    image: "/api/placeholder/400/300"
+  },
   {
     id: 3,
     title: "GNN based Circuit Timing Prediction for VLSI Design",
@@ -221,10 +272,12 @@ const categoryColors = {
   "Startup": "bg-orange-500/10 text-orange-700 border-orange-200",
   "Hardware": "bg-red-500/10 text-red-700 border-red-200",
   "Security": "bg-emerald-500/10 text-emerald-700 border-emerald-200",
-  "AI/ML": "bg-indigo-500/10 text-indigo-700 border-indigo-200"
+  "AI/ML": "bg-indigo-500/10 text-indigo-700 border-indigo-200",
+  "HPC": "bg-sky-500/10 text-sky-700 border-sky-200"
 };
 
 const statusColors = {
+  "Fall 26": "bg-teal-500/10 text-teal-700 border-teal-200",
   "In Development": "bg-yellow-500/10 text-yellow-700 border-yellow-200",
   "Published": "bg-green-500/10 text-green-700 border-green-200",
   "Present": "bg-green-500/10 text-green-700 border-green-200",
@@ -325,6 +378,14 @@ const Projects = () => {
                   </div>
                 )}
 
+                {/* Course label for academic projects */}
+                {project.course && (
+                  <div className="flex items-center text-xs font-medium text-primary mb-3">
+                    <GraduationCap className="w-4 h-4 mr-1.5 shrink-0" />
+                    {project.course}
+                  </div>
+                )}
+
                 {/* Description */}
                 <p className="text-muted-foreground mb-4 leading-relaxed text-sm">
                   {project.description}
@@ -357,7 +418,12 @@ const Projects = () => {
 
                 {/* Action Buttons */}
                 <div className="flex gap-2">
-                  {project.websiteUrl ? (
+                  {project.academic ? (
+                    <div className="flex-1 flex items-center justify-center text-xs text-muted-foreground border border-dashed rounded-md py-2">
+                      <Lock className="w-3.5 h-3.5 mr-1.5" />
+                      Course project · code private per academic policy
+                    </div>
+                  ) : project.websiteUrl ? (
                     <Button 
                       variant="outline" 
                       size="sm" 
